@@ -1,0 +1,40 @@
+# OpenClaw Evolver Configuration
+
+# Target agent to optimize
+target_agent: main
+
+# Optimization goals
+optimization_goals:
+  - reduce_context_size
+  - improve_response_quality
+  - optimize_token_usage
+  - clean_session_history
+
+# Evaluation criteria
+evaluation:
+  response_clarity_weight: 0.3
+  response_accuracy_weight: 0.4
+  token_efficiency_weight: 0.3
+
+# Evolution settings
+evolution:
+  max_iterations: 10
+  max_parallel_variations: 5
+  improvement_threshold: 0.1
+  preserve_history: true
+
+# Files to optimize
+target_files:
+  - SOUL.md
+  - TOOLS.md
+  - AGENTS.md
+  - IDENTITY.md
+
+# Exclusions
+exclude_patterns:
+  - "*.jsonl.backup"
+  - "*.archive"
+  - "session-*.jsonl"
+
+# Auto-apply optimizations (careful!)
+auto_apply: false
