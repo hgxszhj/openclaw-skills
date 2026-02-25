@@ -1,0 +1,30 @@
+{
+  "name": "media-hunter",
+  "version": "1.0.0",
+  "description": "全能视频媒体工具：分析网站、提取链接、绕过防护、下载视频",
+  "main": "scripts/media.py",
+  "scripts": {
+    "test": "python3 scripts/media.py --help",
+    "install": "pip3 install cloudscraper"
+  },
+  "keywords": [
+    "video",
+    "media",
+    "download",
+    "m3u8",
+    "cloudflare",
+    "extract",
+    "analyze"
+  ],
+  "author": "OpenClaw",
+  "license": "MIT",
+  "tags": [
+    "media",
+    "download",
+    "web",
+    "tools"
+  ],
+  "requirements": [
+    "cloudscraper"
+  ]
+}
